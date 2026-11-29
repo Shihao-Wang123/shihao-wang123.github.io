@@ -34,6 +34,8 @@ My research interests focus on the Hodge theory.
 
 12.[Compatibility of Perverse Truncation of Ngô Fibrations](https://arxiv.org/abs/2610.39945).(with Bin Wang and Chenglong Yu)
 
+13.[A_Linear_Bound_for_the_Second_Betti_Number_of_Hyperkähler_Manifolds](notes/2026Spring/A_Linear_Bound_for_the_Second_Betti_Number_of_Hyperkahler_Manifolds.pdf).(with Jie Fu and Zhiwei Zheng)
+
 ### Notes
 
 1.[Basic K3 Surfaces](notes/2025Fall/hyperKahler_seminar_basic_K3_surface.pdf). My note for the hyperKähler seminar. It is a brief introduction to K3 surfaces and some examples of hyperKähler manifolds.
