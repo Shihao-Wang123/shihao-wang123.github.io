@@ -34,7 +34,9 @@ My research interests focus on the Hodge theory.
 
 12.[Compatibility of Perverse Truncation of Ngô Fibrations](https://arxiv.org/abs/2610.39945).(with Bin Wang and Chenglong Yu)
 
-13.[A_Linear_Bound_for_the_Second_Betti_Number_of_Hyperkähler_Manifolds](notes/2026Spring/A_Linear_Bound_for_the_Second_Betti_Number_of_Hyperkahler_Manifolds.pdf).(with Jie Fu and Zhiwei Zheng)
+13.[A Linear Bound for the Second Betti Number of Hyperkähler Manifolds](https://arxiv.org/abs/2611.39840).(with Jie Fu and Zhiwei Zheng)
+
+14.[Hyperkähler Fourfolds with b2=23 Are of K3^\[2\] Type]().(with Jie Fu and Zhiwei Zheng)
 
 ### Notes
 
