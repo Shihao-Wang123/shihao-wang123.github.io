@@ -36,7 +36,7 @@ My research interests focus on the Hodge theory.
 
 13.[A Linear Bound for the Second Betti Number of Hyperkähler Manifolds](https://arxiv.org/abs/2611.39840).(with Jie Fu and Zhiwei Zheng)
 
-14.[Hyperkähler Fourfolds with b2=23 Are of K3^\[2\] Type](https://github.com/Shihao-Wang123/shihao-wang123.github.io/blob/main/notes/2026Fall/hyperkahler_fourfolds_b2_23.pdf) and [PDF version](notes/2026Fall/hyperkahler_fourfolds_b2_23.pdf).(with Jie Fu and Zhiwei Zheng)
+14.[Hyperkähler Fourfolds with b2=23 Are of K3^\[2\] Type](notes/2026Fall/hyperkahler_fourfolds_b2_23.pdf).(with Jie Fu and Zhiwei Zheng)
 
 ### Notes
 
