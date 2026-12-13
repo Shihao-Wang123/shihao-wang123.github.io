@@ -38,6 +38,10 @@ My research interests focus on the Hodge theory.
 
 14.[Hyperkähler Fourfolds with b2=23 Are of K3^\[2\] Type](notes/2026Fall/hyperkahler_fourfolds_b2_23.pdf).(with Jie Fu and Zhiwei Zheng)
 
+15.[Hyperkähler Sixfolds with b2=23 Are of K3^\[3\] Type](notes/2026Fall/hyperkahler_sixfolds_b2_23.pdf).(with Jie Fu and Zhiwei Zheng)
+
+16.[The Second Betti Number of Hyperkähler Manifolds in High Dimensions](notes/2026Fall/hyperkahler_second_betti_dim_ge_20.pdf).(with Jie Fu and Zhiwei Zheng)
+
 ### Notes
 
 1.[Basic K3 Surfaces](notes/2025Fall/hyperKahler_seminar_basic_K3_surface.pdf). My note for the hyperKähler seminar. It is a brief introduction to K3 surfaces and some examples of hyperKähler manifolds.
