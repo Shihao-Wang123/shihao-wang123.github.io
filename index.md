@@ -42,6 +42,8 @@ My research interests focus on the Hodge theory.
 
 16.[The Second Betti Number of Hyperkähler Manifolds in High Dimensions](notes/2026Fall/hyperkahler_second_betti_dim_ge_20.pdf).(with Jie Fu and Zhiwei Zheng)
 
+17.[Second Betti Numbers and Deformation Types of Hyperkähler Manifolds](notes/2026Fall/hyperkahler_second_betti_numbers_and_deformation_types.pdf).(with Jie Fu and Zhiwei Zheng)
+
 ### Notes
 
 1.[Basic K3 Surfaces](notes/2025Fall/hyperKahler_seminar_basic_K3_surface.pdf). My note for the hyperKähler seminar. It is a brief introduction to K3 surfaces and some examples of hyperKähler manifolds.
