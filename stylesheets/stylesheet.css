@@ -202,6 +202,10 @@ a:hover {
     content: normal; }
 .main-content ul, .main-content ol {
   margin-top: 0; }
+#homepage-of-some-of-my-collaborators + ul {
+  text-wrap: balance; }
+#homepage-of-some-of-my-collaborators + ul a {
+  white-space: nowrap; }
 .main-content blockquote {
   padding: 0 1rem;
   margin-left: 0;
