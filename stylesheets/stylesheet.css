@@ -202,9 +202,9 @@ a:hover {
     content: normal; }
 .main-content ul, .main-content ol {
   margin-top: 0; }
-#other-links + ul {
+#other-links + p {
   text-wrap: balance; }
-#other-links + ul a {
+#other-links + p a {
   white-space: nowrap; }
 .main-content blockquote {
   padding: 0 1rem;

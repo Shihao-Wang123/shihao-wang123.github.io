@@ -46,7 +46,7 @@ My research interests focus on the Hodge theory.
 
 ### Other links
 
-- [Jie Fu](https://fujiemath.com/home.html), [Bin Wang](https://sites.google.com/view/binwang/home), [Chenglong Yu](https://chenglongyu.github.io/), [Zhiwei Zheng](https://zhengzhiweimath.github.io/homepage/)
+[Jie Fu](https://fujiemath.com/home.html), [Bin Wang](https://sites.google.com/view/binwang/home), [Chenglong Yu](https://chenglongyu.github.io/), [Zhiwei Zheng](https://zhengzhiweimath.github.io/homepage/)
 
 ### Notes
 
