@@ -44,7 +44,7 @@ My research interests focus on the Hodge theory.
 
 17.[Second Betti Numbers and Deformation Types of Hyperkähler Manifolds](notes/2026Fall/hyperkahler_second_betti_numbers_and_deformation_types.pdf).(with [Jie Fu](https://fujiemath.com/home.html) and [Zhiwei Zheng](https://zhengzhiweimath.github.io/homepage/))
 
-### Homepage of some of my collaborators
+### Other links
 
 - [Jie Fu](https://fujiemath.com/home.html), [Bin Wang](https://sites.google.com/view/binwang/home), [Chenglong Yu](https://chenglongyu.github.io/), [Zhiwei Zheng](https://zhengzhiweimath.github.io/homepage/)
 
